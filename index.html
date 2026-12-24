@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ballastic Privacy Policy</title>
+<style>
+  :root { --bg: #ffffff; --fg: #1d2326; --muted: #5a6468; --rule: #d9dee0; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #121819; --fg: #e6ecec; --muted: #9aa6a8; --rule: #2a3436; } }
+  body { background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; padding: 32px 16px; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 1.8rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--rule); }
+  .meta { color: var(--muted); margin: 0 0 24px; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; }
+  th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--rule); }
+  code { font-size: 0.92em; }
+</style>
+</head>
+<body>
+<main>
+<h1>Ballastic Privacy Policy</h1>
+<p class="meta">Reviver Studio · Effective 24 December 2026 · Applies to Ballastic for Android, Windows, Mac and web browsers.</p>
+
+<p>Ballastic is a long-range target shooting game. It has no accounts, no logins, no ads and no analytics.
+On Android the full game is an optional one-time purchase, handled entirely by Google Play.
+The only data that leaves your device is what the optional daily leaderboard needs, described below.</p>
+
+<h2>What is sent, and when</h2>
+<p>Nothing is sent unless you use the <strong>Daily Challenge</strong> with <strong>Online leaderboard</strong> switched on (Settings; it is on until you switch it off).
+Opening the leaderboard sends only the random player ID below. Finishing a ranked run sends all of the following.
+It goes to our leaderboard provider over an encrypted (HTTPS) connection:</p>
+<table>
+  <tr><th>Data</th><th>Why</th></tr>
+  <tr><td><strong>Nickname</strong>. On Android you pick one the game makes, such as &ldquo;Steady Falcon 42&rdquo;; on Windows, Mac and the web you type your own (3–16 letters, digits, spaces, <code>_</code> or <code>-</code>)</td><td>Shown next to your score on the public daily leaderboard.</td></tr>
+  <tr><td><strong>Random player ID</strong>: a 32-character code the game generates on first launch. It is not derived from your device, phone number or any account.</td><td>Keeps your leaderboard entry apart from other players' and allows one ranked entry per day.</td></tr>
+  <tr><td><strong>Daily score and run details</strong>: score, date, challenge seed, rifle, game version, shots fired, hits, run time, and a fingerprint (SHA-256 hash) of your shot log.</td><td>Ranking, and checking that scores are genuine.</td></tr>
+</table>
+<p>We do <strong>not</strong> collect your name, email address, phone number, contacts, location, photos, advertising ID or device identifiers.
+Like any internet service, the leaderboard provider's servers receive your IP address as part of the connection; we do not use it to identify or locate you.</p>
+
+<h2>Who processes it</h2>
+<p>The leaderboard runs on <a href="https://trytalo.com">Talo</a>, a game backend service that stores the data above on our behalf.
+Talo says it keeps data on servers in Germany and may work out an approximate country and region from an IP address;
+see <a href="https://trytalo.com/privacy">Talo's privacy policy</a>. We do not sell data or share it with anyone else.
+Your nickname and score are visible to other players on the leaderboard.</p>
+
+<h2>Purchases (Android)</h2>
+<p>If you buy the full game, Google Play takes the payment under Google's own privacy policy. We never see your card or
+payment details. The game asks Google Play whether your Google account owns the full game, and keeps that answer on your
+device so the game also opens offline. It is not sent to us.</p>
+
+<h2>What stays on your device</h2>
+<p>Settings, key bindings, your nickname, the random player ID, your full shot log and your recent daily results are saved locally
+(app storage on Android, your user folder on Windows and Mac, browser storage on the web). Uninstalling the game or clearing the site's data removes them.</p>
+
+<h2>Retention and deletion</h2>
+<p>Daily leaderboard entries are kept so past days' rankings can be shown and checked. You can stop sending data at any time by switching
+<strong>Online leaderboard</strong> off. To have your leaderboard entries deleted, email us with your nickname and the dates you played;
+we will remove them within 30 days.</p>
+
+<h2>Permissions (Android)</h2>
+<p><strong>Internet</strong>: to reach the leaderboard. <strong>Vibrate</strong>: for the optional shot vibration setting. Google Play billing: for the optional purchase. Network state: added by the Google Play billing library to check for a connection. No other permissions are requested.</p>
+
+<h2>Children</h2>
+<p>Ballastic is made for players aged 13 and over. It is not directed at children under 13, and we do not knowingly collect data from them.
+If you believe a child under 13 has used the leaderboard, email us and we will delete the entries.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, we will update this page and its effective date.</p>
+
+<h2>Contact</h2>
+<p>Reviver Studio: <a href="mailto:gameballastic@gmail.com">gameballastic@gmail.com</a></p>
+</main>
+</body>
+</html>
